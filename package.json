@@ -1,0 +1,17 @@
+{
+  "name": "shopify-ai-product-description-writer",
+  "version": "1.0.0",
+  "description": "Find missing, thin and duplicate Shopify product descriptions, have Claude draft new ones from the product facts, review a CSV, and publish only the rows you approve.",
+  "main": "src/index.js",
+  "bin": { "sapdw": "bin/sapdw.js" },
+  "files": ["src", "bin", "examples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["shopify", "product-description", "claude", "anthropic", "ai", "shopify-admin-api", "seo", "copywriting"],
+  "license": "MIT",
+  "author": "Ecom Swift LLC",
+  "homepage": "https://github.com/EcomswiftLLC/shopify-ai-product-description-writer",
+  "repository": { "type": "git", "url": "git+https://github.com/EcomswiftLLC/shopify-ai-product-description-writer.git" },
+  "bugs": { "url": "https://github.com/EcomswiftLLC/shopify-ai-product-description-writer/issues" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.8.0" }
+}

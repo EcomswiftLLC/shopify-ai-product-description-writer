@@ -1,0 +1,8 @@
+approve,product_id,product_title,issues,new_description,notes,current_html,source_hash
+,gid://shopify/Product/1,Canvas Tote Bag,missing,"A tote bag in cotton canvas with an inner pocket.
+
+- Cotton canvas
+- Inner pocket
+- Natural or black",,,h9d9808609e4c428d
+,gid://shopify/Product/2,Linen Market Bag,thin,"A waterproof linen bag for market days, 40 cm wide.",check: numbers not in the product facts: 40; claims not in the product facts: waterproof,<p>Nice bag.</p>,h9dd48365108b3394
+,gid://shopify/Product/3,Mystery Item,missing,,"not enough facts: what the item is, its material and size",,h3e13d75e2f121f53
